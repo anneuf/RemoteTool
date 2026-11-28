@@ -7,7 +7,7 @@ algorithms), **Telnet**, **serial consoles**, **RDP** and **VNC**, **SFTP/SCP** 
 **tunnels** and jump hosts, split terminals with broadcast input, an encrypted local vault and a
 shared team vault. Connections live in plain-text *collections* that can be shared through Git.
 
-This repository is for the **beta test** (version 0.9.0): downloads and problem reports. The
+This repository is for the **beta test** (version 0.9.1): downloads and problem reports. The
 source code is not published here.
 
 ## Download
@@ -17,10 +17,10 @@ Get the installer for your system from the
 
 | System | File | Notes |
 | --- | --- | --- |
-| Windows 10/11 (64-bit) | `remote-tool_0.9.0_x64-setup.exe` | Installs for your user, no admin rights. The installer is not signed yet: Windows SmartScreen warns – choose **More info → Run anyway**. |
-| Debian / Ubuntu / Mint (64-bit) | `remote-tool_0.9.0_amd64.deb` | `sudo apt install ./remote-tool_0.9.0_amd64.deb` (pulls in the dependencies). |
-| Any Linux (64-bit) | `remote-tool_0.9.0_amd64.AppImage` | `chmod +x` the file and run it; no installation. |
-| macOS 11+ (Apple silicon) | `remote-tool_0.9.0_aarch64.dmg` | Drag Remote Tool to Applications. Signed and notarised by Apple – it opens without a warning. Intel Macs are not supported by this build. |
+| Windows 10/11 (64-bit) | `remote-tool_0.9.1_x64-setup.exe` | Installs for your user, no admin rights. The installer is not signed yet: Windows SmartScreen warns – choose **More info → Run anyway**. |
+| Debian / Ubuntu / Mint (64-bit) | `remote-tool_0.9.1_amd64.deb` | `sudo apt install ./remote-tool_0.9.1_amd64.deb` (pulls in the dependencies). |
+| Any Linux (64-bit) | `remote-tool_0.9.1_amd64.AppImage` | `chmod +x` the file and run it; no installation. |
+| macOS 11+ (Apple silicon) | `remote-tool_0.9.1_aarch64.dmg` | Drag Remote Tool to Applications. Signed and notarised by Apple – it opens without a warning. Intel Macs are not supported by this build. |
 
 ## First steps
 
